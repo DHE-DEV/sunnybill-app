@@ -1,0 +1,68 @@
+name: voma
+description: VoltMaster Solar Management App
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP Client
+  http: ^1.1.0
+  dio: ^5.3.2
+  
+  # Local Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # State Management
+  provider: ^6.0.5
+  
+  # Device Info
+  device_info_plus: ^9.1.0
+  
+  # Shared Preferences
+  shared_preferences: ^2.2.2
+  
+  # JSON Serialization
+  json_annotation: ^4.8.1
+  
+  # Connectivity
+  connectivity_plus: ^5.0.1
+  
+  # Platform specific UI
+  cupertino_icons: ^1.0.2
+  
+  # Date formatting
+  intl: ^0.18.1
+  
+  # UUID generation
+  uuid: ^4.1.0
+  
+  # QR Code Scanner
+  mobile_scanner: ^3.5.6
+  
+  # Camera permissions
+  permission_handler: ^11.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^3.0.0
+  
+  # Code generation
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
